@@ -152,3 +152,5 @@ cd backend && pytest -q          # 11 pruebas: roles, ventas, PQS, integración,
 ```
 
 Para correrlas contra PostgreSQL: `TEST_DATABASE_URL=postgresql+psycopg://... pytest -q` (la base de pruebas se vacía).
+
+<!-- redeploy trigger: forzar nuevo build limpio tras cache corrupto de BuildKit -->
