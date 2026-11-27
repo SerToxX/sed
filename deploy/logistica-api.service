@@ -1,0 +1,15 @@
+[Unit]
+Description=Sistema de gestión logística (API FastAPI)
+After=network.target postgresql.service
+
+[Service]
+User=logistica
+Group=logistica
+WorkingDirectory=/opt/logistica/backend
+EnvironmentFile=/opt/logistica/backend/.env
+ExecStart=/opt/logistica/.venv/bin/gunicorn -c /opt/logistica/deploy/gunicorn.conf.py app.main:app
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

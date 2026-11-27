@@ -1,0 +1,4 @@
+fecha,canal,sku,cantidad,precio,referencia,cliente_documento,cliente_nombre
+2025-03-14 11:20,Tienda física,DOR-001,1,780,B001-000123,45678912,Ana Quispe
+2025-03-14 11:20,Tienda física,SAL-010,1,420,B001-000123,45678912,Ana Quispe
+2025-03-15 16:05,Sedia,COM-014,4,130,SED-10045,,
